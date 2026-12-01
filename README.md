@@ -1,21 +1,17 @@
 # doti
 
-An icon editor (`.ico`) built in Rust with `egui` / `eframe`, distributed here as a precompiled binary.
+An icon editor (`.ico`) distributed as a ready-to-run Windows package.
 
-## Usage
+## Download & Usage
 
-1. Download `doti.exe` from this repository or from the **Releases** section.
-2. Run `doti.exe` on Windows (no installation required).
+1. Download [doti.zip](https://github.com/minghir/doti/raw/main/doti.zip).
+2. Extract the archive and run `doti.exe` on Windows (no installation required).
 
 ## Key Features
 
 * Multi-resolution icon formats, layers, animation frames, and playback controls.
 * Drawing, selection, and transform tools, plus a console for `dot-lang` scripts.
-* Project saving/loading and export to supported formats (`.ico`, images, and animations).
-
-## Releases
-
-Check the **Releases** tab for versioned binaries (such as `v0.1.0`).
+* Project saving and loading, plus export to supported formats.
 
 ## License
 
